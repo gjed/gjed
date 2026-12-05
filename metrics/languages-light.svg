@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="224" viewBox="0 0 800 224" role="img" aria-labelledby="title desc">
   <title id="title">Most used languages</title>
-  <desc id="desc">Go 40.3%, Python 19.1%, TypeScript 16.8%, HTML 10.3%, HCL 4.4%, CSS 3.5%, Other 5.5%</desc>
+  <desc id="desc">Go 39.0%, TypeScript 19.2%, Python 18.5%, HTML 10.2%, HCL 4.3%, CSS 3.5%, Other 5.4%</desc>
   <style>
     .t { font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .d { font-family: Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif; }
@@ -9,29 +9,29 @@
   <text class="d" x="1" y="28" font-size="24" font-weight="500" fill="#13181D">Most used languages</text>
   <text class="t" x="800" y="28" font-size="13" text-anchor="end" fill="#4F5B66">by code size across 16 public repositories</text>
   <rect x="0" y="40" width="800" height="2" fill="#55305F"/>
-  <rect x="0.0" y="68" width="315.3" height="14" fill="#55305F"/>
-  <rect x="318.3" y="68" width="149.7" height="14" fill="#1F3A4D"/>
-  <rect x="471.0" y="68" width="131.4" height="14" fill="#3D5E74"/>
-  <rect x="605.4" y="68" width="80.8" height="14" fill="#5F8299"/>
-  <rect x="689.1" y="68" width="34.4" height="14" fill="#87A5B8"/>
-  <rect x="726.5" y="68" width="27.3" height="14" fill="#AFC4D2"/>
-  <rect x="756.9" y="68" width="43.1" height="14" fill="#B5AC9C"/>
+  <rect x="0.0" y="68" width="304.8" height="14" fill="#55305F"/>
+  <rect x="307.8" y="68" width="149.8" height="14" fill="#1F3A4D"/>
+  <rect x="460.6" y="68" width="144.7" height="14" fill="#3D5E74"/>
+  <rect x="608.3" y="68" width="80.1" height="14" fill="#5F8299"/>
+  <rect x="691.4" y="68" width="33.3" height="14" fill="#87A5B8"/>
+  <rect x="727.7" y="68" width="27.4" height="14" fill="#AFC4D2"/>
+  <rect x="758.0" y="68" width="42.0" height="14" fill="#B5AC9C"/>
   <g>
     <rect x="0" y="111" width="10" height="10" fill="#55305F"/>
     <text class="t" x="20" y="120.5" font-size="14" fill="#13181D" font-weight="600">Go</text>
-    <text class="m" x="376" y="120.5" font-size="13" text-anchor="end" fill="#4F5B66">40%</text>
+    <text class="m" x="376" y="120.5" font-size="13" text-anchor="end" fill="#4F5B66">39%</text>
     <rect x="0" y="132" width="376" height="1" fill="#D6CFC2"/>
   </g>
   <g>
     <rect x="0" y="141" width="10" height="10" fill="#1F3A4D"/>
-    <text class="t" x="20" y="150.5" font-size="14" fill="#13181D">Python</text>
+    <text class="t" x="20" y="150.5" font-size="14" fill="#13181D">TypeScript</text>
     <text class="m" x="376" y="150.5" font-size="13" text-anchor="end" fill="#4F5B66">19%</text>
     <rect x="0" y="162" width="376" height="1" fill="#D6CFC2"/>
   </g>
   <g>
     <rect x="0" y="171" width="10" height="10" fill="#3D5E74"/>
-    <text class="t" x="20" y="180.5" font-size="14" fill="#13181D">TypeScript</text>
-    <text class="m" x="376" y="180.5" font-size="13" text-anchor="end" fill="#4F5B66">17%</text>
+    <text class="t" x="20" y="180.5" font-size="14" fill="#13181D">Python</text>
+    <text class="m" x="376" y="180.5" font-size="13" text-anchor="end" fill="#4F5B66">19%</text>
     <rect x="0" y="192" width="376" height="1" fill="#D6CFC2"/>
   </g>
   <g>
@@ -43,7 +43,7 @@
   <g>
     <rect x="424" y="111" width="10" height="10" fill="#87A5B8"/>
     <text class="t" x="444" y="120.5" font-size="14" fill="#13181D">HCL</text>
-    <text class="m" x="800" y="120.5" font-size="13" text-anchor="end" fill="#4F5B66">4.4%</text>
+    <text class="m" x="800" y="120.5" font-size="13" text-anchor="end" fill="#4F5B66">4.3%</text>
     <rect x="424" y="132" width="376" height="1" fill="#D6CFC2"/>
   </g>
   <g>
@@ -55,7 +55,7 @@
   <g>
     <rect x="424" y="171" width="10" height="10" fill="#B5AC9C"/>
     <text class="t" x="444" y="180.5" font-size="14" fill="#13181D">Other</text>
-    <text class="m" x="800" y="180.5" font-size="13" text-anchor="end" fill="#4F5B66">5.5%</text>
+    <text class="m" x="800" y="180.5" font-size="13" text-anchor="end" fill="#4F5B66">5.4%</text>
     <rect x="424" y="192" width="376" height="1" fill="#D6CFC2"/>
   </g>
 </svg>
