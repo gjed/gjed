@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="224" viewBox="0 0 800 224" role="img" aria-labelledby="title desc">
   <title id="title">Most used languages</title>
-  <desc id="desc">Go 34.3%, TypeScript 27.5%, Python 16.3%, HTML 9.7%, HCL 3.7%, CSS 3.7%, Other 4.8%</desc>
+  <desc id="desc">Go 32.9%, TypeScript 28.9%, Python 15.3%, HTML 9.0%, HCL 5.6%, CSS 3.6%, Other 4.6%</desc>
   <style>
     .t { font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .d { font-family: Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif; }
@@ -9,53 +9,53 @@
   <text class="d" x="1" y="28" font-size="24" font-weight="500" fill="#ECE6DA">Most used languages</text>
   <text class="t" x="800" y="28" font-size="13" text-anchor="end" fill="#A3ADB5">by code size across 16 public repositories</text>
   <rect x="0" y="40" width="800" height="2" fill="#8A57A0"/>
-  <rect x="0.0" y="68" width="268.5" height="14" fill="#C990E0"/>
-  <rect x="271.5" y="68" width="214.7" height="14" fill="#8FB4C8"/>
-  <rect x="489.2" y="68" width="127.4" height="14" fill="#6D93A8"/>
-  <rect x="619.6" y="68" width="75.7" height="14" fill="#53778C"/>
-  <rect x="698.3" y="68" width="29.3" height="14" fill="#456A80"/>
-  <rect x="730.6" y="68" width="29.1" height="14" fill="#3A5568"/>
-  <rect x="762.7" y="68" width="37.3" height="14" fill="#4F5B66"/>
+  <rect x="0.0" y="68" width="257.6" height="14" fill="#C990E0"/>
+  <rect x="260.6" y="68" width="226.3" height="14" fill="#8FB4C8"/>
+  <rect x="489.9" y="68" width="119.7" height="14" fill="#6D93A8"/>
+  <rect x="612.6" y="68" width="70.5" height="14" fill="#53778C"/>
+  <rect x="686.1" y="68" width="43.8" height="14" fill="#456A80"/>
+  <rect x="732.9" y="68" width="27.8" height="14" fill="#3A5568"/>
+  <rect x="763.7" y="68" width="36.3" height="14" fill="#4F5B66"/>
   <g>
     <rect x="0" y="111" width="10" height="10" fill="#C990E0"/>
     <text class="t" x="20" y="120.5" font-size="14" fill="#ECE6DA" font-weight="600">Go</text>
-    <text class="m" x="376" y="120.5" font-size="13" text-anchor="end" fill="#A3ADB5">34%</text>
+    <text class="m" x="376" y="120.5" font-size="13" text-anchor="end" fill="#A3ADB5">33%</text>
     <rect x="0" y="132" width="376" height="1" fill="#2E3740"/>
   </g>
   <g>
     <rect x="0" y="141" width="10" height="10" fill="#8FB4C8"/>
     <text class="t" x="20" y="150.5" font-size="14" fill="#ECE6DA">TypeScript</text>
-    <text class="m" x="376" y="150.5" font-size="13" text-anchor="end" fill="#A3ADB5">27%</text>
+    <text class="m" x="376" y="150.5" font-size="13" text-anchor="end" fill="#A3ADB5">29%</text>
     <rect x="0" y="162" width="376" height="1" fill="#2E3740"/>
   </g>
   <g>
     <rect x="0" y="171" width="10" height="10" fill="#6D93A8"/>
     <text class="t" x="20" y="180.5" font-size="14" fill="#ECE6DA">Python</text>
-    <text class="m" x="376" y="180.5" font-size="13" text-anchor="end" fill="#A3ADB5">16%</text>
+    <text class="m" x="376" y="180.5" font-size="13" text-anchor="end" fill="#A3ADB5">15%</text>
     <rect x="0" y="192" width="376" height="1" fill="#2E3740"/>
   </g>
   <g>
     <rect x="0" y="201" width="10" height="10" fill="#53778C"/>
     <text class="t" x="20" y="210.5" font-size="14" fill="#ECE6DA">HTML</text>
-    <text class="m" x="376" y="210.5" font-size="13" text-anchor="end" fill="#A3ADB5">9.7%</text>
+    <text class="m" x="376" y="210.5" font-size="13" text-anchor="end" fill="#A3ADB5">9.0%</text>
     <rect x="0" y="222" width="376" height="1" fill="#2E3740"/>
   </g>
   <g>
     <rect x="424" y="111" width="10" height="10" fill="#456A80"/>
     <text class="t" x="444" y="120.5" font-size="14" fill="#ECE6DA">HCL</text>
-    <text class="m" x="800" y="120.5" font-size="13" text-anchor="end" fill="#A3ADB5">3.7%</text>
+    <text class="m" x="800" y="120.5" font-size="13" text-anchor="end" fill="#A3ADB5">5.6%</text>
     <rect x="424" y="132" width="376" height="1" fill="#2E3740"/>
   </g>
   <g>
     <rect x="424" y="141" width="10" height="10" fill="#3A5568"/>
     <text class="t" x="444" y="150.5" font-size="14" fill="#ECE6DA">CSS</text>
-    <text class="m" x="800" y="150.5" font-size="13" text-anchor="end" fill="#A3ADB5">3.7%</text>
+    <text class="m" x="800" y="150.5" font-size="13" text-anchor="end" fill="#A3ADB5">3.6%</text>
     <rect x="424" y="162" width="376" height="1" fill="#2E3740"/>
   </g>
   <g>
     <rect x="424" y="171" width="10" height="10" fill="#4F5B66"/>
     <text class="t" x="444" y="180.5" font-size="14" fill="#ECE6DA">Other</text>
-    <text class="m" x="800" y="180.5" font-size="13" text-anchor="end" fill="#A3ADB5">4.8%</text>
+    <text class="m" x="800" y="180.5" font-size="13" text-anchor="end" fill="#A3ADB5">4.6%</text>
     <rect x="424" y="192" width="376" height="1" fill="#2E3740"/>
   </g>
 </svg>
