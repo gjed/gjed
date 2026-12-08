@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="306" viewBox="0 0 800 306" role="img" aria-labelledby="title desc">
   <title id="title">At a glance</title>
-  <desc id="desc">12,787 contributions since 2015: 3,235 commits, 1,118 pull requests, 743 code reviews, 346 issues, 21 merged upstream, 20 public repositories, 6 stars earned, 10 followers. Last 12 months: 2,996 commits, 906 pull requests, 337 issues, 677 code reviews.</desc>
+  <desc id="desc">12,818 contributions since 2015: 3,245 commits, 1,125 pull requests, 749 code reviews, 346 issues, 21 merged upstream, 20 public repositories, 6 stars earned, 10 followers. Last 12 months: 3,006 commits, 913 pull requests, 337 issues, 683 code reviews.</desc>
   <style>
     .t { font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .d { font-family: Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif; }
@@ -9,9 +9,9 @@
   <text class="d" x="1" y="28" font-size="24" font-weight="500" fill="#13181D">At a glance</text>
   <text class="t" x="800" y="28" font-size="13" text-anchor="end" fill="#4F5B66">@gjed on GitHub</text>
   <rect x="0" y="40" width="800" height="2" fill="#55305F"/>
-  <text class="d" x="0" y="128" font-size="60" font-weight="500" fill="#13181D">12,787</text>
+  <text class="d" x="0" y="128" font-size="60" font-weight="500" fill="#13181D">12,818</text>
   <text class="t" x="0" y="156" font-size="14" fill="#13181D">contributions since 2015</text>
-  <text class="t" x="0" y="178" font-size="13" fill="#4F5B66">11,148 so far in 2026</text>
+  <text class="t" x="0" y="178" font-size="13" fill="#4F5B66">11,179 so far in 2026</text>
   <text class="t" x="0" y="198" font-size="13" fill="#4F5B66">11 years on GitHub</text>
   <text class="t" x="0" y="284" font-size="12" fill="#4F5B66">Activity overview, last 12 months</text>
   <text class="t" x="0" y="300" font-size="12" fill="#4F5B66">as GitHub draws it on the profile</text>
@@ -21,11 +21,11 @@
     <line x1="308" y1="188" x2="456" y2="188"/>
     <line x1="382" y1="114" x2="382" y2="262"/>
   </g>
-  <polygon points="382.0,177.8 387.1,188.0 382.0,201.6 336.9,188.0" fill="#55305F" fill-opacity="0.16" stroke="#55305F" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="382.0,177.8 387.0,188.0 382.0,201.7 337.0,188.0" fill="#55305F" fill-opacity="0.16" stroke="#55305F" stroke-width="2" stroke-linejoin="round"/>
   <circle cx="382.0" cy="177.8" r="3.5" fill="#55305F"/>
-  <circle cx="387.1" cy="188.0" r="3.5" fill="#55305F"/>
-  <circle cx="382.0" cy="201.6" r="3.5" fill="#55305F"/>
-  <circle cx="336.9" cy="188.0" r="3.5" fill="#55305F"/>
+  <circle cx="387.0" cy="188.0" r="3.5" fill="#55305F"/>
+  <circle cx="382.0" cy="201.7" r="3.5" fill="#55305F"/>
+  <circle cx="337.0" cy="188.0" r="3.5" fill="#55305F"/>
   <text class="t" x="382" y="90" font-size="13" font-weight="600" text-anchor="middle" fill="#13181D">14%</text>
   <text class="t" x="382" y="105" font-size="12" text-anchor="middle" fill="#4F5B66">Code review</text>
   <text class="t" x="464" y="185" font-size="13" font-weight="600" text-anchor="start" fill="#13181D">7%</text>
@@ -34,12 +34,12 @@
   <text class="t" x="382" y="295" font-size="12" text-anchor="middle" fill="#4F5B66">Pull requests</text>
   <text class="t" x="300" y="185" font-size="13" font-weight="600" text-anchor="end" fill="#13181D">61%</text>
   <text class="t" x="300" y="200" font-size="12" text-anchor="end" fill="#4F5B66">Commits</text>
-  <text class="d" x="540" y="100" font-size="26" font-weight="500" fill="#13181D">3,235</text>
+  <text class="d" x="540" y="100" font-size="26" font-weight="500" fill="#13181D">3,245</text>
   <text class="t" x="540" y="117" font-size="12.5" fill="#4F5B66">Commits</text>
   <rect x="540" y="127.0" width="260" height="1" fill="#D6CFC2"/>
-  <text class="d" x="682" y="100" font-size="26" font-weight="500" fill="#13181D">1,118</text>
+  <text class="d" x="682" y="100" font-size="26" font-weight="500" fill="#13181D">1,125</text>
   <text class="t" x="682" y="117" font-size="12.5" fill="#4F5B66">Pull requests</text>
-  <text class="d" x="540" y="158" font-size="26" font-weight="500" fill="#13181D">743</text>
+  <text class="d" x="540" y="158" font-size="26" font-weight="500" fill="#13181D">749</text>
   <text class="t" x="540" y="175" font-size="12.5" fill="#4F5B66">Code reviews</text>
   <rect x="540" y="185.0" width="260" height="1" fill="#D6CFC2"/>
   <text class="d" x="682" y="158" font-size="26" font-weight="500" fill="#13181D">346</text>
