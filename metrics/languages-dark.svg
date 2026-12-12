@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="224" viewBox="0 0 800 224" role="img" aria-labelledby="title desc">
   <title id="title">Most used languages</title>
-  <desc id="desc">TypeScript 33.1%, Go 32.4%, Python 13.7%, HTML 8.3%, HCL 5.1%, CSS 3.3%, Other 4.2%</desc>
+  <desc id="desc">TypeScript 33.3%, Go 32.2%, Python 13.6%, HTML 8.3%, HCL 5.0%, CSS 3.3%, Other 4.2%</desc>
   <style>
     .t { font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .d { font-family: Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif; }
@@ -9,13 +9,13 @@
   <text class="d" x="1" y="28" font-size="24" font-weight="500" fill="#ECE6DA">Most used languages</text>
   <text class="t" x="800" y="28" font-size="13" text-anchor="end" fill="#A3ADB5">by code size across 16 public repositories</text>
   <rect x="0" y="40" width="800" height="2" fill="#8A57A0"/>
-  <rect x="0.0" y="68" width="258.7" height="14" fill="#C990E0"/>
-  <rect x="261.7" y="68" width="253.1" height="14" fill="#8FB4C8"/>
-  <rect x="517.7" y="68" width="106.9" height="14" fill="#6D93A8"/>
-  <rect x="627.6" y="68" width="64.9" height="14" fill="#53778C"/>
-  <rect x="695.5" y="68" width="39.6" height="14" fill="#456A80"/>
-  <rect x="738.1" y="68" width="25.7" height="14" fill="#3A5568"/>
-  <rect x="766.8" y="68" width="33.2" height="14" fill="#4F5B66"/>
+  <rect x="0.0" y="68" width="260.7" height="14" fill="#C990E0"/>
+  <rect x="263.7" y="68" width="251.6" height="14" fill="#8FB4C8"/>
+  <rect x="518.3" y="68" width="106.3" height="14" fill="#6D93A8"/>
+  <rect x="627.6" y="68" width="65.0" height="14" fill="#53778C"/>
+  <rect x="695.6" y="68" width="39.4" height="14" fill="#456A80"/>
+  <rect x="738.0" y="68" width="26.0" height="14" fill="#3A5568"/>
+  <rect x="767.0" y="68" width="33.0" height="14" fill="#4F5B66"/>
   <g>
     <rect x="0" y="111" width="10" height="10" fill="#C990E0"/>
     <text class="t" x="20" y="120.5" font-size="14" fill="#ECE6DA" font-weight="600">TypeScript</text>
@@ -43,7 +43,7 @@
   <g>
     <rect x="424" y="111" width="10" height="10" fill="#456A80"/>
     <text class="t" x="444" y="120.5" font-size="14" fill="#ECE6DA">HCL</text>
-    <text class="m" x="800" y="120.5" font-size="13" text-anchor="end" fill="#A3ADB5">5.1%</text>
+    <text class="m" x="800" y="120.5" font-size="13" text-anchor="end" fill="#A3ADB5">5.0%</text>
     <rect x="424" y="132" width="376" height="1" fill="#2E3740"/>
   </g>
   <g>
