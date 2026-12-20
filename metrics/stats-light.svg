@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="306" viewBox="0 0 800 306" role="img" aria-labelledby="title desc">
   <title id="title">At a glance</title>
-  <desc id="desc">14,181 contributions since 2015: 3,539 commits, 1,192 pull requests, 819 code reviews, 386 issues, 24 merged upstream, 20 public repositories, 6 stars earned, 11 followers. Last 12 months: 3,286 commits, 948 pull requests, 377 issues, 752 code reviews.</desc>
+  <desc id="desc">14,223 contributions since 2015: 3,539 commits, 1,192 pull requests, 820 code reviews, 386 issues, 24 merged upstream, 20 public repositories, 6 stars earned, 11 followers. Last 12 months: 3,286 commits, 948 pull requests, 377 issues, 753 code reviews.</desc>
   <style>
     .t { font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .d { font-family: Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif; }
@@ -9,9 +9,9 @@
   <text class="d" x="1" y="28" font-size="24" font-weight="500" fill="#13181D">At a glance</text>
   <text class="t" x="800" y="28" font-size="13" text-anchor="end" fill="#4F5B66">@gjed on GitHub</text>
   <rect x="0" y="40" width="800" height="2" fill="#55305F"/>
-  <text class="d" x="0" y="128" font-size="60" font-weight="500" fill="#13181D">14,181</text>
+  <text class="d" x="0" y="128" font-size="60" font-weight="500" fill="#13181D">14,223</text>
   <text class="t" x="0" y="156" font-size="14" fill="#13181D">contributions since 2015</text>
-  <text class="t" x="0" y="178" font-size="13" fill="#4F5B66">12,542 so far in 2026</text>
+  <text class="t" x="0" y="178" font-size="13" fill="#4F5B66">12,584 so far in 2026</text>
   <text class="t" x="0" y="198" font-size="13" fill="#4F5B66">11 years on GitHub</text>
   <text class="t" x="0" y="284" font-size="12" fill="#4F5B66">Activity overview, last 12 months</text>
   <text class="t" x="0" y="300" font-size="12" fill="#4F5B66">as GitHub draws it on the profile</text>
@@ -39,7 +39,7 @@
   <rect x="540" y="127.0" width="260" height="1" fill="#D6CFC2"/>
   <text class="d" x="682" y="100" font-size="26" font-weight="500" fill="#13181D">1,192</text>
   <text class="t" x="682" y="117" font-size="12.5" fill="#4F5B66">Pull requests</text>
-  <text class="d" x="540" y="158" font-size="26" font-weight="500" fill="#13181D">819</text>
+  <text class="d" x="540" y="158" font-size="26" font-weight="500" fill="#13181D">820</text>
   <text class="t" x="540" y="175" font-size="12.5" fill="#4F5B66">Code reviews</text>
   <rect x="540" y="185.0" width="260" height="1" fill="#D6CFC2"/>
   <text class="d" x="682" y="158" font-size="26" font-weight="500" fill="#13181D">386</text>
