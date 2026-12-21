@@ -9,11 +9,11 @@
   <text class="d" x="1" y="28" font-size="24" font-weight="500" fill="#13181D">Most used languages</text>
   <text class="t" x="800" y="28" font-size="13" text-anchor="end" fill="#4F5B66">by code size across 16 public repositories</text>
   <rect x="0" y="40" width="800" height="2" fill="#55305F"/>
-  <rect x="0.0" y="68" width="318.2" height="14" fill="#55305F"/>
-  <rect x="321.2" y="68" width="220.2" height="14" fill="#1F3A4D"/>
-  <rect x="544.4" y="68" width="93.9" height="14" fill="#3D5E74"/>
-  <rect x="641.3" y="68" width="60.2" height="14" fill="#5F8299"/>
-  <rect x="704.5" y="68" width="35.2" height="14" fill="#87A5B8"/>
+  <rect x="0.0" y="68" width="318.1" height="14" fill="#55305F"/>
+  <rect x="321.1" y="68" width="220.5" height="14" fill="#1F3A4D"/>
+  <rect x="544.5" y="68" width="93.9" height="14" fill="#3D5E74"/>
+  <rect x="641.4" y="68" width="60.2" height="14" fill="#5F8299"/>
+  <rect x="704.6" y="68" width="35.2" height="14" fill="#87A5B8"/>
   <rect x="742.7" y="68" width="25.2" height="14" fill="#AFC4D2"/>
   <rect x="770.9" y="68" width="29.1" height="14" fill="#B5AC9C"/>
   <g>
