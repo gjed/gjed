@@ -58,17 +58,17 @@ awesome-prometheus-alerts have merged changes of mine.
 
 <!-- recent-prs:start -->
 
+- [M0Rf30/yap#302](https://github.com/M0Rf30/yap/pull/302): feat(fetch): try a source mirror before the original URL · 2026-12-25
 - [M0Rf30/pkgformat#14](https://github.com/M0Rf30/pkgformat/pull/14): fix(deb/apt): let all compete with the host architecture on version · 2026-12-09
 - [M0Rf30/pkgformat#13](https://github.com/M0Rf30/pkgformat/pull/13): fix(rpm/dnf): let noarch compete with the host architecture on version · 2026-12-09
 - [M0Rf30/yap#291](https://github.com/M0Rf30/yap/pull/291): fix(aptinstall): replace files by rename instead of truncating them in place · 2026-12-09
 - [openartifact/openartifact#325](https://github.com/openartifact/openartifact/pull/325): feat(audit): stream audit events as OTLP log events · 2026-10-29
 - [openartifact/openartifact#320](https://github.com/openartifact/openartifact/pull/320): feat: experimental frontend telemetry behind a same-origin relay (#222) · 2026-10-29
-- [openartifact/openartifact#326](https://github.com/openartifact/openartifact/pull/326): docs(monitoring): state what OTLP log records carry and test the logs startup gate · 2026-10-28
 
 <!-- recent-prs:end -->
 
 <!-- updated:start -->
 
-<p align="center"><sub>Cards regenerated daily by a GitHub Actions workflow · last run 2026-12-24</sub></p>
+<p align="center"><sub>Cards regenerated daily by a GitHub Actions workflow · last run 2026-12-25</sub></p>
 
 <!-- updated:end -->
