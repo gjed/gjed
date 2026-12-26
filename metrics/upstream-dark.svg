@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="454" viewBox="0 0 800 454" role="img" aria-labelledby="title desc">
   <title id="title">Upstream contributions</title>
-  <desc id="desc">grafana/grafana (78576 stars, 2 merged), samber/awesome-prometheus-alerts (8293 stars, 1 merged), apache/camel (6457 stars, 3 merged), project-zot/zot (3259 stars, 1 merged), grafana/helm-charts (2017 stars, 1 merged), kiegroup/appformer (189 stars, 1 merged), openartifact/openartifact (179 stars, 6 merged), kiegroup/drools-wb (109 stars, 1 merged), kiegroup/kie-wb-distributions (76 stars, 1 merged), kiegroup/jbpm-wb (55 stars, 1 merged), kiegroup/kie-wb-common (45 stars, 1 merged), M0Rf30/yap (22 stars, 2 merged), sighupio/workshop-material (7 stars, 1 merged), M0Rf30/pkgformat (0 stars, 2 merged)</desc>
+  <desc id="desc">grafana/grafana (78586 stars, 2 merged), samber/awesome-prometheus-alerts (8293 stars, 1 merged), apache/camel (6458 stars, 3 merged), project-zot/zot (3263 stars, 1 merged), grafana/helm-charts (2017 stars, 1 merged), kiegroup/appformer (189 stars, 1 merged), openartifact/openartifact (180 stars, 7 merged), kiegroup/drools-wb (109 stars, 1 merged), kiegroup/kie-wb-distributions (76 stars, 1 merged), kiegroup/jbpm-wb (55 stars, 1 merged), kiegroup/kie-wb-common (45 stars, 1 merged), M0Rf30/yap (22 stars, 2 merged), sighupio/workshop-material (7 stars, 1 merged), M0Rf30/pkgformat (0 stars, 2 merged)</desc>
   <style>
     .t { font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .d { font-family: Newsreader, 'Source Serif 4', Georgia, 'Times New Roman', serif; }
@@ -62,8 +62,8 @@
     <image x="0" y="408" width="32" height="32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAACoklEQVR4nOyZX2hSbxjHX49n0/nzHM/0N6mroiC6CYqiRiGNgggaFHUxqRZRDKst+zPqKrrYrbRSYSKtoDVIooiI6CKKirUQiqIoRhAy6A+45lGPuuPUY1g9NcabM9aOR/Z8j+D7ft/34vmc5znv4x+2WCySWhYDAwSoXYBcjgxcTjwPy2CoKt0sn4HIh9wFjzgayTdaGW/QzvNMzWSgUCA3rkmn3GOjkTwhRIwpQX8cFtUTC4O/06ePea9HfD+SA6N0PX0iN2/IOFpMYGi1hO7eTg1cSmazMJ8iM6fzBe1Wmx4MjQGMRfP+3vjrl5NgULRmneFMjw1mWiqhh/cz/YFEJl0OeMFC/a42M8w0AxAXCwFfPDyc/fOW0mtrq2l/B280MtoCeDY0EfAlkgkFDIps/zNdJ4VVq41gaAMgnVIu9iUePZgAg66Nmxo6Oi1ms6o3fmaAVy9kf298/Gu5G89bmENHLesdDWBoA0CWlSv9yXt3MmDQtbbZcOS4IDSqd2JWBDDybtLrEb98LoBBkcmkO3iY37zlPzC0BHAzJJWPfsXKene30GRn6cuqX9MbWWy84HZFUxLlsK83kH0H+G3bzTodWBrQ9KPDatO7uiww+61ly+vO9zW17tBW9JQSIoQ4WkzhYXno8c/P93qWOPdwO9s4fZUf18pK6MclJRW3KyrGlEWL2WOnhSVL62FlBvWcy1a0j6az3QYYzi4DhBCOZzpPCG/fZHe3W+oqDV4zJRS6KoUGpe9Dcut6uvRGiHMv52znYMuca2oMv0SNoTr9fw5PIQRAAARAAARAAARAAARAAASYPwBsuUW1vtfO6wxgI8NGho0MGxk2MlUaWWiQ8lsfZuAfZAABEAABahyA/h8ZZkC9DCAAAiAAAlQX4NsAAJ7Mb525gIwAAAAASUVORK5CYII=" clip-path="url(#avatar)"/>
     <circle cx="16" cy="424" r="15.5" fill="none" stroke="#2E3740"/>
     <text class="m" x="46" y="421" font-size="13" fill="#A3ADB5">openartifact/<tspan fill="#ECE6DA">openartifact</tspan></text>
-    <text class="t" x="46" y="439" font-size="12.5" fill="#A3ADB5">6 merged PRs</text>
-    <text class="d" x="376" y="429" font-size="20" text-anchor="end" fill="#ECE6DA">179<tspan class="t" font-size="12" fill="#A3ADB5" dx="4">stars</tspan></text>
+    <text class="t" x="46" y="439" font-size="12.5" fill="#A3ADB5">7 merged PRs</text>
+    <text class="d" x="376" y="429" font-size="20" text-anchor="end" fill="#ECE6DA">180<tspan class="t" font-size="12" fill="#A3ADB5" dx="4">stars</tspan></text>
   </g>
   <rect x="0" y="451" width="376" height="1" fill="#2E3740"/>
   <g>
